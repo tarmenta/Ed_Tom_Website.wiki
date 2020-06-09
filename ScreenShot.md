@@ -1,3 +1,2 @@
-![WebStorm](WebStormProof.png)
+![WebStorm](https://raw.githubusercontent.com/tarmenta/CS490/master/WebStormProof.png)
 
-![https://raw.githubusercontent.com/tarmenta/CS490/master/WebStormProof.png](WebStorm shot)
