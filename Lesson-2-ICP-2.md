@@ -10,3 +10,5 @@ Code for color grid
 
 Picture of my color grid
 ![ColorGridPage](https://raw.githubusercontent.com/tarmenta/CS490/master/Lesson2/Pictures/ColorGridPage.png)
+
+Video of Lesson in link
