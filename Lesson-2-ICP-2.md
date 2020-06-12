@@ -8,7 +8,9 @@ Picture of my HTML task
 
 Code for google
 
-[Google Code](https://raw.githubusercontent.com/tarmenta/CS490/master/Lesson2/Code/GooglePage/index.html)
+[Google Code index.html](https://raw.githubusercontent.com/tarmenta/CS490/master/Lesson2/Code/GooglePage/index.html)
+[Google Code style.css](https://raw.githubusercontent.com/tarmenta/CS490/master/Lesson2/Code/GooglePage/style.css)
+
 
 Picture of my google
 ![GooglePage](https://raw.githubusercontent.com/tarmenta/CS490/master/Lesson2/Pictures/GooglePage.png)
