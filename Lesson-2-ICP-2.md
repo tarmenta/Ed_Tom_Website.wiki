@@ -22,4 +22,4 @@ Code for color grid
 Picture of my color grid
 ![ColorGridPage](https://raw.githubusercontent.com/tarmenta/CS490/master/Lesson2/Pictures/ColorGridPage.png)
 
-Video of Lesson in link
+Video of Lesson in [Link](https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=315021cc-31a3-497f-bd56-abd8002fc382)
