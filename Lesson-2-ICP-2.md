@@ -1,3 +1,7 @@
+Here is the wiki page for ICP2.
+This project was a little harder to develop. While the first HTML practice documentation was easy. Practicing with headers, paragraphs, unordered list and ordered list. Things got more complicated putting the video and clickable picture into HTML. 
+
+
 Code for HTML Task
 [HTML code](https://github.com/tarmenta/CS490/blob/master/Source/Lesson2/Code/basicHTML/index.html)
 
