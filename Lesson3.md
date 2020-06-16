@@ -16,6 +16,9 @@ most of the program was easy.
 ![end game](https://raw.githubusercontent.com/tarmenta/CS490/master/Documention/Lesson3/endGame.png)
 
 I used 3 different files to help program
+
 I used an JavaScript [file](https://raw.githubusercontent.com/tarmenta/CS490/master/Source/Lesson3/Rock_Paper_Scissors/app.js)
+
 An HTML [file](https://raw.githubusercontent.com/tarmenta/CS490/master/Source/Lesson3/Rock_Paper_Scissors/index.html)
+
 and a css [file](https://raw.githubusercontent.com/tarmenta/CS490/master/Source/Lesson3/Rock_Paper_Scissors/style.css)
