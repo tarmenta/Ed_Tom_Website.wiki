@@ -15,6 +15,8 @@ Figuring out how to complete the UI was a little hard but once I got how to tie 
 most of the program was easy.
 ![end game](https://raw.githubusercontent.com/tarmenta/CS490/master/Documention/Lesson3/endGame.png)
 
+Video [Link is here](https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=2fe8a25e-a8b2-4333-8711-abdc0161578b)
+
 I used 3 different files to help program
 
 I used an JavaScript [file](https://raw.githubusercontent.com/tarmenta/CS490/master/Source/Lesson3/Rock_Paper_Scissors/app.js)
