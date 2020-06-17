@@ -1,0 +1,35 @@
+= Here is the web_Lesson4:JavaScript, jQuery
+
+The first project was
+
+=== 1.Hover Image
+
+This project was taking some already made HTML and CSS file and adding
+the JavaScript to make it change pictures based on the position of the mouse.
+
+
+
+Here is where I got the original code
+
+https://raw.githubusercontent.com/tarmenta/CS490/master/Documention/Lesson4/noJava.gif
+
+
+As you can see the mouse wasn't picking up anything, then when I followed the instructions and added JavaScript functions
+
+
+
+
+This is the JavaScript functions I added 
+
+https://raw.githubusercontent.com/tarmenta/CS490/master/Documention/Lesson4/Java.png
+
+
+Now using the first function will allow the mouse to contain 
+the data of picture and words and change the empty picture to whatever the mouse is over.
+With the second function I am able to undo and set the main picture back to the original empty state
+being executed the second i am off of each picture at the bottom.
+https://raw.githubusercontent.com/tarmenta/CS490/master/Documention/Lesson4/withJava.gif
+
+
+Here is a video of this project
+
