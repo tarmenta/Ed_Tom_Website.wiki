@@ -15,7 +15,7 @@ Code for HTML Task
 
 Picture of my HTML task
 
-![HTML task](https://raw.githubusercontent.com/tarmenta/CS490/master/Lesson2/Pictures/HTMLTaskPage.png)
+![HTML task](https://raw.githubusercontent.com/tarmenta/CS490/master/Documention/Lesson2/Pictures/HTMLTaskPage.png)
 
 
 Code for google
