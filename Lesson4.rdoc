@@ -38,4 +38,7 @@ This project was harder to program once I got the JavaScript working properly.
 All I have left is to add extra detail to make the site more exciting.
 
 Here you should see the site being able to search the api.github properly to what is typed.
+https://raw.githubusercontent.com/tarmenta/CS490/master/Documention/Lesson4/GithubSearching.gif
 
+This is a working link and it does open into a new tab
+https://raw.githubusercontent.com/tarmenta/CS490/master/Documention/Lesson4/GithubLink.gif
