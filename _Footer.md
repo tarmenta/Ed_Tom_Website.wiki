@@ -5,5 +5,5 @@ Video for [Lesson2](https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id
 ***
 Video for [Lesson3](https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=2fe8a25e-a8b2-4333-8711-abdc0161578b)
 ***
-Video for [Lesson4]()
+Video for [Lesson4](https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=5289d108-2d4b-4364-aa8a-abde01247979)
 ****
