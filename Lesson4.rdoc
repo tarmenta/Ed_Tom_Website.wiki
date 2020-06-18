@@ -48,4 +48,4 @@ So there is not a lot of detail in the page HTML the real work so far is in the 
 Here is app.js doing most of the background work of requesting information and then display what is needed.
 I even had to figure out how to put HTML formatting into the JavaScript.
 Allowing me to eventually start using CSS in JavaScript to make things look better
-https://raw.githubusercontent.com/tarmenta/CS490/master/Documention/Lesson4/JavacodeGit.png 
+https://raw.githubusercontent.com/tarmenta/CS490/master/Documention/Lesson4/GitHubJavacode.png 
