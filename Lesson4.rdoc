@@ -31,5 +31,11 @@ being executed the second i am off of each picture at the bottom.
 https://raw.githubusercontent.com/tarmenta/CS490/master/Documention/Lesson4/withJava.gif
 
 
-Here is a video of this project
-https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=2fe8a25e-a8b2-4333-8711-abdc0161578b
+
+= 2.GitHub User Finder
+
+This project was harder to program once I got the JavaScript working properly.
+All I have left is to add extra detail to make the site more exciting.
+
+Here you should see the site being able to search the api.github properly to what is typed.
+
