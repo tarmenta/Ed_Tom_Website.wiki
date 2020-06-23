@@ -7,3 +7,4 @@ Video for [Lesson3](https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id
 ***
 Video for [Lesson4](https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=5289d108-2d4b-4364-aa8a-abde01247979)
 ****
+Video for [Lesson5]|()
